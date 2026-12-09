@@ -1,4 +1,4 @@
-# IBM Data Science Capstone – SpaceX Falcon 9 landing prediction
+# IBM Data Science Capstone - SpaceX Falcon 9 landing prediction
 
 Capstone project for the IBM Data Science Professional Certificate (Applied Data Science Capstone).
 
@@ -9,8 +9,8 @@ The goal here is to predict whether the first stage lands successfully, which te
 
 | Step | File |
 |---|---|
-| Data collection – SpaceX REST API | `jupyter-labs-spacex-data-collection-api.ipynb` |
-| Data collection – web scraping (Wikipedia) | `jupyter-labs-webscraping.ipynb` |
+| Data collection - SpaceX REST API | `jupyter-labs-spacex-data-collection-api.ipynb` |
+| Data collection - web scraping (Wikipedia) | `jupyter-labs-webscraping.ipynb` |
 | Data wrangling | `labs-jupyter-spacex-Data wrangling.ipynb` |
 | EDA with SQL | `jupyter-labs-eda-sql-coursera_sqllite.ipynb` |
 | EDA with data visualization | `jupyter-labs-eda-dataviz.ipynb` |
