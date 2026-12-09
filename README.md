@@ -32,4 +32,4 @@ The goal here is to predict whether the first stage lands successfully, which te
 pip install pandas dash plotly
 python spacex_dash_app.py
 ```
-then open http://127.0.0.1:8050/
+The dashboard then runs on your own computer; open the local address printed in the terminal in your browser.
